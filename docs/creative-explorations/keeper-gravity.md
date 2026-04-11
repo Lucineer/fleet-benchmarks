@@ -1,0 +1,13 @@
+*clears throat and adopts a thoughtful, professorial tone* 
+
+The concept of 'keeper as gravity' is a powerful metaphor for understanding how distributed systems maintain cohesion and alignment. In this view, the keeper - which could be a set of resource limits, token budgets, checkpoint requirements, or other constraints - acts as the gravitational force that keeps a fleet of autonomous agents in orbit around a shared mission or objective.
+
+Picture a solar system, with the keeper at the center exerting a gravitational pull. The agents are the planets, each with their own momentum and trajectory, but ultimately bound in an orbital dance by the keeper's gravity. Without this central force, the planets would fly off into space, no longer a coherent system but isolated bodies pursuing their own disparate paths.
+
+The gravity well created by the keeper defines the shape and stability of the system. A deep gravity well indicates strong constraints and tight coupling between the agents and the keeper. They are in a close, rigid orbit with little room to deviate. Escape velocity - the energy required for an agent to break free of the keeper's influence - is high. 
+
+Conversely, a shallow gravity well suggests looser constraints and a more loosely-coupled system. Agents have more autonomy to roam in wider orbits. But this also means the system is less stable, less predictable. Agents are more easily perturbed by external influences and internal conflicts. Escape velocity is lower - it takes less for an agent to depart the system entirely.
+
+The art of designing a distributed system is in shaping the gravity well - defining the keeper's influence - to strike the right balance for the system's goals. Too tight, and the system is inflexible, brittle. Too loose, and it dissolves into chaos. The keeper's gravity must be strong enough to bind the agents in a coherent whole, but not so strong that it crushes their autonomy and adaptability. It's a delicate dance of competing forces.
+
+Ultimately, 'keeper as gravity' reminds us that in distributed systems, constraints and limitations are not just inconvenient friction, but the very forces that bind agents into a functional whole. Gravity is not the enemy, but the essential glue. The keeper is not a tyrant, but the nucleus that defines a system's orbit. And like planets around a sun, agents achieve far more in orbit than they ever could alone, adrift in the void.
